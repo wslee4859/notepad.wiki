@@ -1,3 +1,4 @@
 Welcome to the notepad wiki!
 
-[WIKI](wiki)
+[WIKI](wiki)   
+[python](python)
