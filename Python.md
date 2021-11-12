@@ -1,6 +1,12 @@
 # return list.sort()가 반환되지 않는 경우 
 https://minorman.tistory.com/16
 
+### 진행률 프로세스바 
+
+https://skillmemory.tistory.com/17
+
+* tqdm
+
 
 ### 중복값 찾기
 
