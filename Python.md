@@ -20,3 +20,7 @@ https://rfriend.tistory.com/266
 
 - pd.Series.value_counts() 를 이용한 유일한 값별 개수 세기
 
+### Column 상태에 따라 재정의 
+```
+dr_temp['ability_gap'] = [10 if x>=10 else x for x in dr_temp['ability_gap']]
+```
