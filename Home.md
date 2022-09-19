@@ -5,3 +5,5 @@ Welcome to the notepad wiki!
 [python](python)
 
 [도커](Docker)
+
+[Powershell](Powershell)
